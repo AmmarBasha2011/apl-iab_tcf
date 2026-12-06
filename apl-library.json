@@ -1,0 +1,20 @@
+{
+  "name": "iab_tcf",
+  "package": "iab-tcf",
+  "version": "1.0.0",
+  "title": "مكتبة iab_tcf — مكتبة iab_tcf للغة APL للغة APL",
+  "description": "مكتبة iab_tcf للغة APL. كلمات عربية للغة APL تلف حزمة iab_tcf.",
+  "entry": "iab_tcf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "iab-tcf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "iab_tcf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-iab_tcf"
+}
