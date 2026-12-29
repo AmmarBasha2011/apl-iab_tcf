@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة iab_tcf للغة APL
 
 مكتبة iab_tcf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `iab_tcf`.
